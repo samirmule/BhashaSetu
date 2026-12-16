@@ -871,6 +871,7 @@ render_html("""
     <strong>🌐 BhashaSetu</strong><br>
     Multilingual AI Assistant for Government Services<br>
     Powered by Retrieval-Augmented Generation (RAG) and Google Gemini<br>
+    Developed by <strong>Samir Mule</strong><br>
     © 2026 BhashaSetu · Built with Streamlit
 </div>
 """)
