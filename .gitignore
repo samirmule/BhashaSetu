@@ -1,0 +1,36 @@
+﻿
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environments
+.venv/
+venv/
+BhashaSetu/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model and application caches
+.cache/
+
+# Local duplicate project folder
+BhashaSetu/
+
+# IDE/agent tooling
+.github/modernize/
+
+# Development and backup files
+rag_engine_backup.py
+test_rag.py
+test_gemini.py
