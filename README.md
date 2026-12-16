@@ -41,9 +41,10 @@ https://bhashasetu-ai.streamlit.app
 6. **Answer Generation:** Google Gemini generates an answer using the retrieved context.
 7. **Source Display:** Relevant document references are shown with the answer.
 
+
 ## 🏗️ Project Structure
 
-
+```
 BhashaSetu/
 │
 ├── app.py
@@ -52,7 +53,7 @@ BhashaSetu/
 ├── .env.example
 ├── .gitignore
 └── documents/
-
+```
 
 
 
