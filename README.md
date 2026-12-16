@@ -46,12 +46,15 @@ https://bhashasetu-ai.streamlit.app
 
 BhashaSetu/
 │
-├── app.py              # Streamlit application
-├── rag_engine.py       # RAG pipeline and Gemini integration
-├── requirements.txt    # Python dependencies
-├── .env.example        # Example environment configuration
-├── .gitignore          # Git ignored files
-└── documents/          # Uploaded document storage (if configured)
+├── app.py
+├── rag_engine.py
+├── requirements.txt
+├── .env.example
+├── .gitignore
+└── documents/
+
+
+
 
 
 ## 🚀 Getting Started
