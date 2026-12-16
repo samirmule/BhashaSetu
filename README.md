@@ -9,6 +9,14 @@ Try BhashaSetu here:
 
 https://bhashasetu-ai.streamlit.app
 
+## 📸 Application Screenshots
+
+### 1. Application Interface
+![BhashaSetu Interface](screenshots/bhashasetu_home.png)
+
+### 2. Working Demo
+![BhashaSetu Working](screenshots/bhashasetu_working.png)
+
 ## ✨ Features
 
 - **PDF Document Upload:** Upload government documents in PDF format.
